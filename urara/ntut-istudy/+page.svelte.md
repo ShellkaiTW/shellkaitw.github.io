@@ -4,7 +4,7 @@ summary: '讓北科 i 學園上未被標記為可下載的 PDF 檔案可正常�
 image: '/ntut_istudy.png'
 alt: 'Shellkai Huang'
 created: 2026-01-14
-updated: 2026-03-01
+updated: 2026-12-03
 tags:
  - Userscript
  - TamperMonkey
@@ -27,7 +27,7 @@ tags:
 ![image](https://hackmd.io/_uploads/r1FMdRNSWx.png)
 
 ### Step 3. 安裝腳本
-[腳本下載連結](https://gist.github.com/ShellkaiTW/74f5f54e4429b2dbbe321f8d871a0e1c/raw/71e158eb3745fcc17a3f8bc6348b54821bbabbde/iStudy_PDF_Downloader.user.js)
+[Greasy Fork 專案連結](https://greasyfork.org/zh-TW/scripts/571676-force-enable-download-pdf-function-on-ntut-istudy-plus-%E5%8C%97%E7%A7%91i%E5%AD%B8%E5%9C%92)
 
 點擊連結後會自動跳到腳本安裝頁面，請點擊「安裝」(我已經安裝完成，所以截圖顯示重新安裝)
 ![image](https://hackmd.io/_uploads/H1SYYC4BWe.png)

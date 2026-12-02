@@ -3,7 +3,7 @@ title: 'About Me!'
 image: '/hello-world/kita-ikuyo.jpg'
 alt: 'Shellkai Huang'
 created: 2022-11-25
-updated: 2025-08-04
+updated: 2026-12-03
 ---
 <script lang="ts">
   
@@ -113,5 +113,6 @@ More Coming Soon...
 * RHCE (Red Hat Certified Engineer)
 
 ## 授課 / 其他經驗
-* 2023 臺北市立松山工農 - 黑客 IT 社 工作室網路架設課程講師 & 活動長
-* 2024 臺北市立松山工農技術中心@資訊科選手室 設備管理員
+* 2023 臺北市立松山工農 - 黑客 IT 社 | 工作室網路架設課程講師 & 活動長
+* 2024 臺北市立松山工農技術中心@資訊科選手室 | 設備管理員
+* 2026 北科 hi 客社 | 社長

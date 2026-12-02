@@ -7,12 +7,12 @@ export const site: SiteConfig = {
   title: "Shellkai",
   subtitle: "If it works, don't touch it.",
   lang: 'zh-TW',
-  description: 'Copyright © ShellkaiTW 2025 - All right reserved\tPowered by SvelteKit/Urara',
+  description: 'Copyright © ShellkaiTW 2026 - All right reserved\tPowered by SvelteKit/Urara',
   author: {
     avatar: '/assets/profile.jpg',
     name: 'Shellkai Huang',
-    status: '👾',
-    bio: 'SAIHS ➔ NTUT<br />主攻網路規劃及伺服器架設，也喜歡 Android 刷機及 Root，希望有一天能搭建屬於自己的 HomeLab<br />#NSC #Skills39 #Skills54',
+    status: '🥀',
+    bio: 'NTUT<br />主攻網路規劃及伺服器架設，也喜歡 Android 刷機及 Root，希望有一天能搭建屬於自己的 HomeLab<br />#NSC #Skills39 #Skills54',
     // pnpm install @iconify-json/simple-icons
     metadata: [
       {
