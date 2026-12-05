@@ -20,10 +20,10 @@ jobs:
         with:
           version: 8
 
-      - name: Install Node.js 20 🟢
+      - name: Install Node.js 22 🟢
         uses: actions/setup-node@v4
         with:
-          node-version: '20' # 這裡強制鎖定版本，解決 localStorage 報錯問題
+          node-version: '22' # 強制鎖定版本，解決 localStorage 報錯問題
           cache: 'pnpm'
 
       - name: Install dependencies 🔧
